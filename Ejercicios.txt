@@ -1,0 +1,91 @@
+Ejercicio 1: Obtener los Clientes que Tienen un Nombre Específico LISTO
+Objetivo: Usando LINQ, obtén una lista de clientes cuyo nombre contenga un valor específico. Por ejemplo, filtrar todos los clientes cuyo nombre comienza con “Juan”.
+Pistas:
+•	Utiliza el método Where para filtrar los clientes.
+•	Utiliza ToList() para devolver los resultados como una lista.
+
+
+Ejercicio 2: Obtener los Productos con Precio Mayor a un Valor Específico LISTO
+Objetivo: Usando LINQ, obtén una lista de productos cuyo precio sea mayor que un valor específico, por ejemplo, 20.
+Pistas:
+•	Utiliza Where para filtrar productos con un precio mayor que el valor proporcionado.
+•	Usa ToList() para obtener los resultados en una lista.
+
+
+Ejercicio 3: Obtener el Detalle de los Productos en una Orden LISTO
+Objetivo: Usando LINQ, obtiene una lista de productos en una orden específica. Por ejemplo, filtrar los productos en la orden con OrderId = 1.
+Pistas:
+•	Utiliza Where para filtrar los detalles de la orden con un OrderId específico.
+•	Utiliza Select para proyectar el nombre del producto y la cantidad.
+•	Usa ToList() para devolver los resultados como una lista.
+
+
+Ejercicio 4: Obtener la Cantidad Total de Productos por Orden LISTO
+Objetivo: Usando LINQ, calcula la cantidad total de productos de una orden específica. Por ejemplo, para la orden con OrderId = 1, calcula la suma de las cantidades de los productos.
+Pistas:
+•	Filtra por el OrderId con Where.
+•	Proyecta la Quantity de los productos usando Select.
+•	Usa Sum() para calcular la cantidad total de productos.
+
+
+Ejercicio 5: Obtener el Producto Más Caro LISTO
+Objetivo: Usando LINQ, encuentra el producto con el precio más alto.
+Pistas:
+•	Utiliza OrderByDescending para ordenar los productos por precio de forma descendente.
+•	Usa FirstOrDefault() para obtener el primer producto (el más caro).
+
+
+
+Ejercicio 6: Obtener Todos los Pedidos Realizados Después de una Fecha Específica LISTO
+Objetivo: Usando LINQ, filtra todos los pedidos realizados después de una fecha específica (por ejemplo, “2025-05-01”).
+Pistas:
+•	Usa Where para filtrar los pedidos por fecha.
+•	Utiliza ToList() para devolver los resultados como una lista.
+
+
+
+Ejercicio 7: Obtener el Promedio de Precio de los Productos LISTO
+Objetivo: Usando LINQ, calcula el precio promedio de los productos disponibles en la base de datos.
+Pistas:
+•	Utiliza Average() para calcular el precio promedio.
+•	Proyecta el Price de los productos usando Select.
+
+
+Ejercicio 8: Obtener Todos los Productos que No Tienen Descripción
+Objetivo: Usando LINQ, filtra los productos que no tienen descripción.
+Pistas:
+•	Utiliza Where para filtrar productos donde el campo Description sea nulo o vacío.
+•	Utiliza ToList() para devolver los resultados como una lista.
+
+
+
+Ejercicio 9: Obtener el Cliente con Mayor Número de Pedidos
+Objetivo: Usando LINQ, encuentra el cliente que ha realizado la mayor cantidad de pedidos.
+Pistas:
+•	Utiliza GroupBy para agrupar los pedidos por ClientId.
+•	Utiliza OrderByDescending para ordenar los grupos por el número de pedidos.
+•	Proyecta el ClientId y el número de pedidos usando Select y Count().
+
+
+
+Ejercicio 10: Obtener Todos los Pedidos y sus Detalles (Nombre del Producto y Cantidad)
+Objetivo: Usando LINQ, obtiene todos los pedidos y muestra el nombre de cada producto junto con la cantidad en cada pedido.
+Pistas:
+•	Utiliza Where para obtener todos los detalles de las órdenes.
+•	Proyecta el ProductName y la Quantity de cada detalle de la orden.
+•	Usa ToList() para devolver los resultados como una lista.
+
+
+
+Ejercicio 11: Obtener Todos los Productos Vendidos por un Cliente Específico
+Objetivo: Usando LINQ, filtra todos los productos vendidos a un cliente específico, por ejemplo, con ClientId = 1.
+Pistas:
+•	Filtra las órdenes por ClientId usando Where.
+•	Proyecta el ProductName de los productos vendidos a ese cliente.
+
+
+Ejercicio 12: Obtener Todos los Clientes que Han Comprado un Producto Específico
+Objetivo: Usando LINQ, filtra todos los clientes que han comprado un producto específico, por ejemplo, con ProductId = 2.
+Pistas:
+•	Filtra las OrderDetails por ProductId usando Where.
+•	Proyecta el ClientName de los clientes que han comprado ese producto.

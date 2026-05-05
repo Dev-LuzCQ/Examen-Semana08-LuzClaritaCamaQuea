@@ -1,0 +1,6 @@
+@Examen_Semena08_LuzCamaQuea_HostAddress = http://localhost:5113
+
+GET {{Examen_Semena08_LuzCamaQuea_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
